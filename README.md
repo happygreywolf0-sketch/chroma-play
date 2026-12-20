@@ -1,11 +1,17 @@
-# 色域 CHROMA
+# 色域 CHROMA · 上海内测服
 
-免费的双人策略卡牌内测，适用于 Windows 64 位。每场对局十回合，可创建好友房或真人匹配。
+十回合的双人策略卡牌对决。招募英雄，调整阵型，用诡计改变战局。
 
-[另一条下载线路](https://raw.githubusercontent.com/happygreywolf0-sketch/chroma-play/main/CHROMA-Play.exe)　·　**[下载 Windows 启动器](https://github.com/happygreywolf0-sketch/chroma-play/releases/download/v1797712475/CHROMA-Play-3.exe)**　·　[游戏官网](https://happygreywolf0-sketch.github.io/chroma-play/)　·　[官网直下](https://happygreywolf0-sketch.github.io/chroma-play/CHROMA-Play.exe?rev=3)
+## [下载 Windows 64 位国内启动器](https://cnb.cool/chroma-shanghai/play/-/git/raw/main/CHROMA-CN.exe)
 
-1. 双击启动器，首次下载约 270 MB。以前下载过旧版启动器的玩家请替换一次。
-2. 网络超时时启动器会尝试切换线路，重新打开可继续下载。以后用同一启动器进入游戏即可检查更新。
-3. 一人创建房间，另一人输入六位房间码加入。
+**试玩 0.4.6 · 构建 1797753563**　更新战场、2D 棋盘、匹配、教学、大厅与结算界面。新增对局牌面切换、幻象牌面和翻页动画。
 
-启动器第 3 版 SHA-256 校验值为 `A75D1769F8BB0F4C52D813FC53508F8A8B4509AED39F04D0A7090E11E69E77D4`。
+手机上请将本页链接发送到 Windows 电脑，在电脑浏览器里下载。首次运行下载约 273 MB。原版 CHROMA-Play.exe 用户请改用国内启动器 CHROMA-CN.exe。无需手动解压。请保留启动器，每次用它进入游戏即可检查更新。
+
+1. 双击 CHROMA-CN.exe，等待游戏打开。下载中断后可以重新打开，已校验的分段会保留。
+2. 一人创建房间，把六位房间码发给朋友。另一人输入房间码加入。
+3. 也可以点击「真人匹配」，等待在线对手。
+
+![游戏棋盘](https://cnb.cool/chroma-shanghai/play/-/git/raw/main/board.png)
+
+国内版使用独立安装目录。原版玩家首次切换需要重新下载一次。启动器 SHA-256 为 FB8E234736628CBB029BC557C4AC7DB72D40C8555D0A3FCCECC806947266EF53
